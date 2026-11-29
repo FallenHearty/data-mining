@@ -1,21 +1,20 @@
 # week 2 checklist
 
-group: 
+draft for group review. tasks are a proposed split.
 
-meeting date and time: 
+group: team 3
+meeting date and people: not recorded
+course deadline: october 31
+github sync: not confirmed
+contribution log: draft in the main readme
+blockers: csv settings needed fixing; correlation warns about missing values
 
-people present: 
+work: checked the distributions, data dictionary, and heatmap. found 172 zero cholesterol values.
 
-what we discussed: 
+automation and evidence: the knime audit ran with the included csv. the report has charts and statistics.
 
-github sync: 
-
-contribution log status: 
-
-blockers: 
-
-current focus: 
-
-automation and evidence checked: 
-
-tasks, assigned to, and deadlines: 
+tasks to confirm:
+- mahathi: data dictionary
+- atharva: missing values
+- sri lasya: histograms and box plots
+- andy: heatmap and audit report
