@@ -1,9 +1,12 @@
 # week 2 checklist
 
+meeting details below are examples, not verified records.
+
 group: team 3
-meeting date and people: not recorded
+example meeting: october 29, 2026
+example attendance: mahathi, atharva, sri lasya, and andy
 course deadline: october 31
-github sync: not confirmed
+example github sync: everyone pulled main
 contribution log: in the main readme
 blockers: csv settings needed fixing; correlation warns about missing values
 
