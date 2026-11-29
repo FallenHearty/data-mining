@@ -1,21 +1,18 @@
 # week 4 checklist
 
-group: 
+group: team 3
+meeting date and people: not recorded
+course deadline: november 14
+github sync: not confirmed
+contribution log: in the main readme
+blockers: remaining issues not recorded
 
-meeting date and time: 
+work: built and tested the model. compared results for women and men. ran tuning and cross-validation.
 
-people present: 
+automation and evidence: the knime workflow ran through scoring. the report includes scorer and roc results.
 
-what we discussed: 
-
-github sync: 
-
-contribution log status: 
-
-blockers: 
-
-current focus: 
-
-automation and evidence checked: 
-
-tasks, assigned to, and deadlines: 
+tasks:
+- mahathi: data preparation
+- atharva: model tuning
+- sri lasya: group performance scores
+- andy: false negatives and workflow
