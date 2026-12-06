@@ -49,3 +49,13 @@ Task split. Due dates are the course deadlines. Team members should confirm the 
 - Atharva: threshold adjustment.
 - Sri Lasya: before and after scores.
 - Andy: workflows and report.
+
+
+## Week 6–7 - presentation assignments
+
+The group chat listed these slide assignments on December 2:
+
+- Andy: slides 1–3.
+- Mahathi: slides 4–5.
+- Sri Lasya: slides 6–7.
+- Atharva: slides 8–9.
