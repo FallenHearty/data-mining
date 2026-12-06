@@ -24,7 +24,7 @@ This project uses heart disease data to explore patient health and build a predi
 
 # Contribution Log
 
-Draft task split. Due dates are the course deadlines. Team members should confirm the assignments.
+Task split. Due dates are the course deadlines. Team members should confirm the assignments.
 
 ## Week 2 - due October 31
 - Mahathi: data dictionary.
