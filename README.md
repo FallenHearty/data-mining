@@ -28,25 +28,25 @@ This project uses heart disease data to explore patient health and build a predi
 ## Week 2 - due October 31
 - Mahathi: data dictionary.
 - Atharva: missing values.
-- Sri Lasya: histograms and box plots.
+- Sri Laasya: histograms and box plots.
 - Andy: heatmap and audit report.
 
 ## Week 3 - due November 7
 - Mahathi: cleaned data.
 - Atharva: cholesterol comparisons.
-- Sri Lasya: patient comparisons.
+- Sri Laasya: patient comparisons.
 - Andy: heart rate ratio and workflow.
 
 ## Week 4 - due November 14
 - Mahathi: data preparation.
 - Atharva: model tuning.
-- Sri Lasya: group performance scores.
+- Sri Laasya: group performance scores.
 - Andy: false negatives and workflow.
 
 ## Week 5 - due November 21
 - Mahathi: oversampling.
 - Atharva: threshold adjustment.
-- Sri Lasya: before and after scores.
+- Sri Laasya: before and after scores.
 - Andy: workflows and report.
 
 
@@ -56,5 +56,5 @@ The group chat listed these slide assignments on December 2:
 
 - Andy: slides 1–3.
 - Mahathi: slides 4–5.
-- Sri Lasya: slides 6–7.
+- Sri Laasya: slides 6–7.
 - Atharva: slides 8–9.
