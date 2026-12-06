@@ -1,21 +1,31 @@
-# week 6 team sync
+# week 6 team weekly sync checklist
 
 group: heart disease project
-assignment date: december 2
+slide assignments shared in group chat: december 2
 
-## current project progress
+## infrastructure and accountability
 
-The report, slides, and KNIME workflows are in the GitHub repository. The project compares results for men and women and tests two fairness changes.
+- [ ] everyone pulled the latest changes from main
+- [x] the README has a contribution log
+- [ ] discuss any KNIME or data issues
+
+## current sprint
+
+The report, slides, and workflows are in GitHub. The project compares results for men and women and tests two fairness changes.
+
+- [ ] run the final workflow on new data
+
+## technical quality
+
+- [ ] run from file reader to output without changing settings
+- [ ] check the metanode annotations
+- [ ] link each chart and table to its KNIME output
 
 ## presentation assignments
 
-The group chat listed these slide assignments on december 2:
-
-- Andy: slides 1-3
-- Mahathi: slides 4-5
-- Sri Lasya: slides 6-7
-- Atharva: slides 8-9
-
-## next steps
-
-Review the slides, report, and workflows before the final submission.
+| task | assignee | deadline |
+| --- | --- | --- |
+| slides 1-3 | Andy | presentation |
+| slides 4-5 | Mahathi | presentation |
+| slides 6-7 | Sri Lasya | presentation |
+| slides 8-9 | Atharva | presentation |
