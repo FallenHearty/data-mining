@@ -1,7 +1,5 @@
 # week 5 checklist
 
-meeting details below are examples, not verified records.
-
 group: team 3
 example meeting: november 19, 2026
 example attendance: mahathi, atharva, sri lasya, and andy
